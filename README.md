@@ -207,8 +207,11 @@ OpenCompass 是一款开源、高效、全面的评测大模型体系及开放�
 
 \[[官方网站](https://opencompass.org.cn/)]   \[[Github](https://github.com/open-compass/opencompass)]
 
+### 8. BenchGecko
 
+BenchGecko 汇总公开排行榜上的大模型基准分数，每个分数注明来源和日期，并列出每个模型在各家供应商的价格，以及 BenchGecko 自己的模型测试。提供免费API和开放数据集（CC BY 4.0）。
 
+\[[官方网站](https://benchgecko.ai/zh/)]   \[[开放数据](https://doi.org/10.5281/zenodo.25733100)]
 
 ## 开源模型库平台
 
